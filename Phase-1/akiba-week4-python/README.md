@@ -21,7 +21,7 @@ Working through these examples helped me understand the difference between chang
 ## Files
 
 - `questions.py` contains the assignment explanations and runnable code examples.
-- `student_marks_manager.py` 
+- `student_marks_manager.py`
 
 ## Requirements
 
