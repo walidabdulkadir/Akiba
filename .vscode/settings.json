@@ -1,3 +1,10 @@
 {
-  "python.terminal.useEnvFile": true
+  "python.terminal.useEnvFile": true,
+  "python-envs.pythonProjects": [
+    {
+      "path": "Phase-2/week2-django-setup/kb_api",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
 }
