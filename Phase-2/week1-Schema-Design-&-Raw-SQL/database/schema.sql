@@ -1,6 +1,3 @@
-CREATE DATABASE knowledge_base;
-
-
 -- 1. USERS TABLE
 CREATE TABLE users (
     id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -139,3 +136,12 @@ CREATE INDEX idx_documents_category_id
 
 CREATE INDEX idx_document_tags_tag_id
     ON document_tags(tag_id);
+
+-- the deleted_at column
+ALTER TABLE documents
+ADD COLUMN IF NOT EXISTS deleted_at TIMESTAMP;
+
+-- Soft-delete a document
+UPDATE documents
+SET deleted_at = CURRENT_TIMESTAMP
+WHERE id = 1;
